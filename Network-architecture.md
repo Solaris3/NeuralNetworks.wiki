@@ -26,8 +26,6 @@ Notation:
 
      Layer_ReLU(),
 
-     Layer_MaxPool((1,1)),
-
      Layer_FullyCon(512,0.05),
 
      Layer_SoftMax()
